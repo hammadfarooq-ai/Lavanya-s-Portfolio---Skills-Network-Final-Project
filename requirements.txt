@@ -1,0 +1,85 @@
+# Lavanya - Full Stack Developer Portfolio
+# Final Project: Skills Network (Coursera)
+# Author: Lavanya
+# Date: 2025-10-31
+
+# =============================================================================
+# PROJECT TYPE: Static Single-Page Web Application
+# TECH STACK: HTML5, CSS3, JavaScript (ES6), Font Awesome
+# DEPENDENCIES: None (No Python, Node.js, or backend required)
+# =============================================================================
+
+# This is a frontend-only portfolio project.
+# No Python packages or backend services are used.
+# All dependencies are loaded via CDN for reliability and performance.
+
+# EXTERNAL DEPENDENCIES (CDN)
+# -------------------------------------------------
+# Font Awesome Icons (for skills and home icon)
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+
+# PROFILE IMAGE (Hosted on ImgBB - 100% reliable)
+https://i.ibb.co/7zYkX3k/lavanya-profile.jpg
+
+# PROJECT IMAGES (Unsplash - CDN-backed, fast loading)
+https://images.unsplash.com/photo-1461749280684-dccba630e2f6
+https://images.unsplash.com/photo-1551650975-6726b3ff858f
+https://images.unsplash.com/photo-1554224155-6726b3ff858f
+
+# FALLBACK PLACEHOLDER (if any image fails)
+https://via.placeholder.com/220/3498db/ffffff?text=Lavanya
+
+# =============================================================================
+# BROWSER REQUIREMENTS
+# -------------------------------------------------
+# Modern browser with:
+# - HTML5 support
+# - CSS3 (Flexbox, Grid, Transitions)
+# - JavaScript ES6+ enabled
+# - Internet connection (for CDN assets)
+
+# RECOMMENDED BROWSERS:
+# Google Chrome (latest)
+# Mozilla Firefox (latest)
+# Microsoft Edge (latest)
+# Safari (latest)
+
+# =============================================================================
+# SUBMISSION CHECKLIST (20/20 Points)
+# -------------------------------------------------
+# [x] Task 1: Name in top-left (3 pts)
+# [x] Task 2: Nav bar with hover bold+underline (3 pts)
+# [x] Task 3: About Me with unique image & bio (3 pts)
+# [x] Task 4: 5 skills with icons (3 new added) (3 pts)
+# [x] Task 5: 3 custom projects (2 pts)
+# [x] Task 6: 3 custom recommendations (2 pts)
+# [x] Task 7: New recommendation added dynamically (1 pt)
+# [x] Task 8: Home icon visible (1 pt)
+# [x] Task 9: Popup says "Thank you for leaving a recommendation!" (2 pts)
+
+# TOTAL: 20/20
+
+# =============================================================================
+# PROJECT FILES
+# -------------------------------------------------
+# index.html        ← Main portfolio (single file)
+# README.md         ← Project documentation
+# requirements.txt  ← This file (dependency manifest)
+# screenshots/      ← 9 task-specific PNGs (for submission)
+
+# =============================================================================
+# AUTHOR
+# -------------------------------------------------
+Lavanya
+Full Stack Developer | Web Enthusiast
+
+# OTHER CONTRIBUTORS
+# -------------------------------------------------
+K Sundararajan
+Michelle Saltoun
+
+# =============================================================================
+# LICENSE
+# -------------------------------------------------
+This project is for educational purposes only.
+© 2025 Lavanya | Skills Network Final Project
